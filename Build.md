@@ -2,6 +2,13 @@
 
 ## Linux 
 
+* Clone the repository
+* Check if you have prerequisites installed 
+<pre> sudo apt-get install qtcreator gcc g++ libtbb-dev libcv-dev libhighgui-dev graphviz valgrind</pre>
+* Enter the root directory of the code enter
+<pre>qmake -r && make</pre>
+
+
 ## Building GCC 4.7.0, GCC 4.8.0 (and almost any other GCC) for Ubuntu Linux
 
 * Download GCC 4.7.0 from ftp://ftp.gwdg.de/pub/misc/gcc/releases/gcc-4.7.0/gcc-4.7.0.tar.gz
