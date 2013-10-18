@@ -1,3 +1,3 @@
 Welcome to the corecvs wiki!
 
-* [Build][Build]  [Build]
+* [Build](https://github.com/PimenovAlexander/corecvs/wiki/Build)
