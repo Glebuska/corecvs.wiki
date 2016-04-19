@@ -18,6 +18,10 @@ sudo apt-get install qt5-default gcc g++
 sudo apt-get install libtbb-dev libcv-dev libhighgui-dev graphviz valgrind libxtst-dev
 </pre> 
 * You will also need to either build Google Test, or switch off all tests 
+<pre> 
+sudo apt-get install libgtest-dev
+</pre> 
+
 * Configuration is stored in file cvs-config.pri. Please edit it according to how you want to build the project
 * Enter the root directory of the code enter
 <pre>qmake -r && make</pre>
