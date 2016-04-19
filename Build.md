@@ -13,7 +13,7 @@ git clone https://github.com/PimenovAlexander/corecvs.git .
 <pre> 
 sudo apt-get install qt5-default gcc g++ 
 </pre> 
-* Optional prerequisites. I recommend installing them.
+* Optional prerequisites. I recommend installing them, otherwise you will have to switch them off in cvs-config.pri file
 <pre> 
 sudo apt-get install libtbb-dev libcv-dev libhighgui-dev graphviz valgrind libxtst-dev
 </pre> 
@@ -21,6 +21,8 @@ sudo apt-get install libtbb-dev libcv-dev libhighgui-dev graphviz valgrind libxt
 * Configuration is stored in file cvs-config.pri. Please edit it according to how you want to build the project
 * Enter the root directory of the code enter
 <pre>qmake -r && make</pre>
+Or on all cores
+<pre>qmake -r && make -j</pre>
 
 ## cvs-config.pri
 
