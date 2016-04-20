@@ -16,6 +16,7 @@ sudo apt-get install qt5-default gcc g++
 * Optional prerequisites. I recommend installing them, otherwise you will have to switch them off in cvs-config.pri file
 <pre> 
 sudo apt-get install libtbb-dev libcv-dev libhighgui-dev graphviz valgrind libxtst-dev
+sudo apt-get install libavcodec-dev libavutil-dev
 </pre> 
 * You will also need to either build Google Test (http://askubuntu.com/questions/145887/why-no-library-files-installed-for-google-test), or switch off all tests 
 <pre> 
@@ -47,7 +48,7 @@ This file allows you to switch on and off several features of the build
 Dependency related. If there is a problem  with a build try switching off dependences
  * with_ueye     - add IDS UEye camera support
  * with_opencv   - add openCV wrappers
- * with_avcodec  - add AV Codec support for input
+ * with_avcodec  - add AV Codec support for input (needs libavcodec-dev libavutil-dev)
 
 
 
