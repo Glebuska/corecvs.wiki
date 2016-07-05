@@ -11,7 +11,7 @@ git clone https://github.com/PimenovAlexander/corecvs.git .
 </pre>
 * Check if you have prerequisites installed (Qt should be Qt5)
 <pre> 
-sudo apt-get install qt5-default gcc g++ 
+sudo apt-get install qt5-default qt5-qmake gcc g++ 
 </pre> 
 * Optional prerequisites. I recommend installing them, otherwise you will have to switch them off in cvs-config.pri file
 <pre> 
