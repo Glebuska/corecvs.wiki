@@ -16,7 +16,7 @@ sudo apt-get install qt5-default qt5-qmake gcc g++
 * Optional prerequisites. I recommend installing them, otherwise you will have to switch them off in cvs-config.pri file
 <pre> 
 sudo apt-get install libtbb-dev libcv-dev libhighgui-dev graphviz valgrind libxtst-dev
-sudo apt-get install libavcodec-dev libavutil-dev
+sudo apt-get install libavcodec-dev libavutil-dev libavformat-dev libswscale-dev
 </pre> 
 * You will also need to either build Google Test (http://askubuntu.com/questions/145887/why-no-library-files-installed-for-google-test), or switch off all tests 
 <pre> 
