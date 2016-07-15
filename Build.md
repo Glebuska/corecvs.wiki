@@ -33,6 +33,10 @@ sudo mv libg* /usr/lib/
 Or on all cores
 <pre>qmake -r && make -j</pre>
 
+## Tips for building with QtCreator
+
+NB. Please switch shadow build off
+
 ## cvs-config.pri
 
 This file allows you to switch on and off several features of the build
