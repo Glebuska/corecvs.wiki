@@ -13,12 +13,13 @@ git clone https://github.com/PimenovAlexander/corecvs.git .
 <pre> 
 sudo apt-get install qt5-default qt5-qmake gcc g++ 
 </pre> 
-* Optional prerequisites. I recommend installing them, otherwise you will have to switch them off in cvs-config.pri file
+* Optional prerequisites. I recommend installing them, otherwise you will have to switch them off in cvs-config.pri file.
 <pre> 
 sudo apt-get install libtbb-dev libcv-dev libhighgui-dev graphviz valgrind libxtst-dev
 sudo apt-get install libavcodec-dev libavutil-dev libavformat-dev libswscale-dev
 </pre> 
-* You will also need to either build Google Test (http://askubuntu.com/questions/145887/why-no-library-files-installed-for-google-test), or switch off all tests 
+* You will also need to either build Google Test (http://askubuntu.com/questions/145887/why-no-library-files-installed-for-google-test), or switch off all tests. Let's review your options
+** Install gest in the system (not ideal)
 <pre> 
 sudo apt-get install libgtest-dev cmake
 cd /usr/src/gtest
@@ -26,7 +27,8 @@ sudo cmake .
 sudo make
 sudo mv libg* /usr/lib/
 </pre> 
-
+** Clone gtest inside our repo (recommended)
+** Disable tests on cvs-open.pro
 * Configuration is stored in file cvs-config.pri. Please edit it according to how you want to build the project
 * Enter the root directory of the code enter
 <pre>qmake -r && make</pre>
