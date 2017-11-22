@@ -19,6 +19,7 @@ sudo apt-get install libtbb-dev libcv-dev libhighgui-dev graphviz valgrind libxt
 sudo apt-get install libavcodec-dev libavutil-dev libavformat-dev libswscale-dev
 </pre> 
 * You will also need to either build Google Test (http://askubuntu.com/questions/145887/why-no-library-files-installed-for-google-test), or switch off all tests. Let's review your options
+
 ** Install gest in the system (not ideal)
 <pre> 
 sudo apt-get install libgtest-dev cmake
