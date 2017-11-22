@@ -20,7 +20,7 @@ sudo apt-get install libavcodec-dev libavutil-dev libavformat-dev libswscale-dev
 </pre> 
 * You will also need to either build Google Test (http://askubuntu.com/questions/145887/why-no-library-files-installed-for-google-test), or switch off all tests. Let's review your options
 
-** Install gest in the system (not ideal)
+1. Install gest in the system (not ideal)
 <pre> 
 sudo apt-get install libgtest-dev cmake
 cd /usr/src/gtest
@@ -28,8 +28,15 @@ sudo cmake .
 sudo make
 sudo mv libg* /usr/lib/
 </pre> 
-** Clone gtest inside our repo (recommended)
-** Disable tests on cvs-open.pro
+2. Clone gtest inside our repo (recommended)
+So far it is not submodule for political reasons. You may do it submodule in your fork.
+<pre> 
+cd ./siblings
+git clone https://github.com/google/googletest.git 
+cp -r googletest/googletest gtest
+</pre> 
+After this - cvs-open.pro would find it.
+** Disable tests on cvs-open.pro (discouraged)
 * Configuration is stored in file cvs-config.pri. Please edit it according to how you want to build the project
 * Enter the root directory of the code enter
 <pre>qmake -r && make</pre>
