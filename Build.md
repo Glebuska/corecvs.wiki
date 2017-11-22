@@ -36,7 +36,7 @@ git clone https://github.com/google/googletest.git
 cp -r googletest/googletest gtest
 </pre> 
 After this - cvs-open.pro would find it.
-** Disable tests on cvs-open.pro (discouraged)
+3. Disable tests on cvs-open.pro (discouraged)
 * Configuration is stored in file cvs-config.pri. Please edit it according to how you want to build the project
 * Enter the root directory of the code enter
 <pre>qmake -r && make</pre>
@@ -45,7 +45,7 @@ Or on all cores
 
 ## Tips for building with QtCreator
 
-NB. Please switch shadow build off
+NB. **Please switch shadow build off**
 
 ## cvs-config.pri
 
