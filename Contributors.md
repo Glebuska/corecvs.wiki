@@ -19,3 +19,9 @@ Incomplete list of authors (in no particular order):
 * Осечкина Мария
 * Мельников Александр
 * Литвинов Юрий
+
+Students
+* Kirill Smirnov
+* Anastasiia Fadeeva 
+* Sabrina Musatian
+
