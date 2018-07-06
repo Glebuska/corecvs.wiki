@@ -33,10 +33,18 @@ sudo mv libg* /usr/lib/
 2. Clone gtest inside our repo (recommended)
 So far it is not submodule for political reasons. You may do it submodule in your fork.
 <pre> 
+mkdir -P siblings
 cd ./siblings
 git clone https://github.com/google/googletest.git 
 cp -r googletest/googletest gtest
 </pre> 
+
+Alternatively
+<pre> 
+cd ./siblings
+./clone_gtest.sh
+</pre> 
+
 After this - cvs-open.pro would find it.
 
 3. Disable tests on cvs-open.pro (discouraged)
