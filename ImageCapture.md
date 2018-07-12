@@ -22,60 +22,59 @@ Here are the supported frame sources.
 
 Usage
 
-prec:(PRINTF TEMPLATE)
-
+   `prec:(PRINTF TEMPLATE)`
 
 Full format string:
 
-"^([^,]*)(,(\\d*)/(\\d*))?(,(\\d*)ms)?(,skip)?$"
+   `"^([^,]*)(,(\\d*)/(\\d*))?(,(\\d*)ms)?(,skip)?$"`
 
+Examples:
 
-Examples
-
-./vimouse prec:../data/pair/image0001%0.0s_c%d.pgm
-./vimouse prec:../data/pair/image%04d_c%d.pgm
+  ` ./vimouse prec:../data/pair/image0001%0.0s_c%d.pgm`
+   `./vimouse prec:../data/pair/image%04d_c%d.pgm`
 
 You can specify the delay between frames, simulating different FPS. There are two ways to do it
 
-./vimouse prec:../data/pair/image%04d_c%d.pgm,1/10
-./vimouse prec:../data/pair/image%04d_c%d.pgm,100ms
+`./vimouse prec:../data/pair/image%04d_c%d.pgm,1/10`
+`./vimouse prec:../data/pair/image%04d_c%d.pgm,100ms`
 
 Edit this section
 -- > DSHOW
 
 Examples
 
-virecorder.exe dshow:0,1:1/30:800x600
-virecorder.exe dshow:0,1:1/30:fjpeg:1280x720
+`virecorder.exe dshow:0,1:1/30:800x600`
+`virecorder.exe dshow:0,1:1/30:fjpeg:1280x720`
 
 Recomended:
-   vimouse.exe dshow:0,1:1/30:fjpeg:960x544
+`   vimouse.exe dshow:0,1:1/30:fjpeg:960x544`
 
 Note you should precisely specify the right parameters, DShow won't adopt to the nearest ones.
-Edit this section
+
 -- > DSHOWD
 
 This is useful with Black China camera.
+`./bin/vimouse dshowd:0:1/30:rc`
 
-./bin/vimouse dshowd:0:1/30:rc
-
-Edit this section
 -- > V4L2
 
 This works only for Linux
 
-./bin/vimouse v4l2:/dev/video0,/dev/video1:1/30:fjpeg:640x480
-./bin/vimouse v4l2:/dev/video0,/dev/video1:1/30:yuyv:640x480
+`./bin/vimouse v4l2:/dev/video0,/dev/video1:1/30:fjpeg:640x480`
+`./bin/vimouse v4l2:/dev/video0,/dev/video1:1/30:yuyv:640x480`
 
-Edit this section
+Single camera
+`./bin/vimouse v4l2:/dev/video0`  
+
+
 -- > V4L2D
 
 This works only for Linux. This is useful with Black China camera.
 
-./bin/vimouse v4l2d:/dev/video0:1/30:640x480:rc
-./bin/vimouse v4l2d:/dev/video0:1/30:640x480:rcf
+`./bin/vimouse v4l2d:/dev/video0:1/30:640x480:rc`
+`./bin/vimouse v4l2d:/dev/video0:1/30:640x480:rcf`
 
-./bin/vimouse v4l2d:/dev/video0:1/30:1280x480:sbs
+`./bin/vimouse v4l2d:/dev/video0:1/30:1280x480:sbs`
 
 Edit this section
 -- > UEYE
@@ -87,16 +86,16 @@ To test the cameras, you can use "ueyedemo". With this tools you can play with t
 
 UEye framesource allows to set up the following parameters
 
-    Pixel Clock (default value 85MHz.)
-    FPS (default is 50fps)
-    Binning
-    Global/Rolling shutter
+  Pixel Clock (default value 85MHz.)
+  FPS (default is 50fps)
+  Binning
+  Global/Rolling shutter
 
-./bin/vimouse ueye:1001,1002:85mhz:50fps:x2:global:esync
-                      \ /      |     |    |    |     |
-                       |       |     |    |    |     \---> Sychronization type (esync, fsync, hsync)
-                       |       |     |    |    \---------> Shutter type (rolling, global)    
-                       |       |     |    \--------------> Binning - reduce image by factor of 2 on camera( x1 and x2 are supported for our cams)
-                       |       |     \-------------------> FPS (in esync high fps are unavailable)
-                       |       \-------------------------> Pixel clock  
-                       \---------------------------------> Device ids   
+    ./bin/vimouse ueye:1001,1002:85mhz:50fps:x2:global:esync
+                          \ /      |     |    |    |     |
+                           |       |     |    |    |     \---> Sychronization type (esync, fsync, hsync)
+                           |       |     |    |    \---------> Shutter type (rolling, global)    
+                           |       |     |    \--------------> Binning - reduce image by factor of 2 on camera( x1 and x2 are supported for our cams)
+                           |       |     \-------------------> FPS (in esync high fps are unavailable)
+                           |       \-------------------------> Pixel clock  
+                           \---------------------------------> Device ids   
