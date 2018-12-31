@@ -1,5 +1,7 @@
 # Instruction how to build a project
 
+
+
 ## Linux 
 * Get git 
 <pre>sudo apt-get install git</pre>
@@ -63,6 +65,7 @@ Or on all cores
 ## Tips for building with QtCreator
 
 NB. **Please switch shadow build off**
+
 
 ## cvs-config.pri
 
