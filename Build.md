@@ -65,7 +65,7 @@ Or on all cores
 ## Tips for building with QtCreator
 
 NB. **Please switch shadow build off**
-
+![](http://doc.qt.io/qtcreator/images/qtcreator-projectpane.png)
 
 ## cvs-config.pri
 
