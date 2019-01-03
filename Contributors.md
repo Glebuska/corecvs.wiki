@@ -1,6 +1,8 @@
 Introduction
 
-  Despite me (AP) being the maintainer of the open version of the library it is actually created within CVS company by a lot of developers. It also include code from students of Faculty of Mathematics and Mechanics of SPbSU (http://www.math.spbu.ru/en/).
+  Despite me (AP) being the maintainer of the open version of the library it is actually created within CVS company by a lot of developers. It also includes code contributed by students of Faculty of Mathematics and Mechanics of SPbSU (http://www.math.spbu.ru/en/).
+
+  If you have participated in the project, but I forgot to mention you, please send me a message, I would gladly correct the list and/or add you contacts.
 
 Incomplete list of authors (in no particular order):
 
@@ -20,7 +22,9 @@ Incomplete list of authors (in no particular order):
 * Мельников Александр
 * Литвинов Юрий
 
-Students
+* Дмитрий Корчемкин
+
+Students 2017
 * Kirill Smirnov
 * Anastasiia Fadeeva 
 * Sabrina Musatian
