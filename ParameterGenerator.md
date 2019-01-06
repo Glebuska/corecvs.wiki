@@ -1,18 +1,15 @@
-h1. ParameterGenerator
+# ParameterGenerator
 
-{{toc}}
-
-
-h2. -> Motivation 
+## -> Motivation 
 
 Parameter generator is a code generation tool that simplifies the manipulation with code. In many places plain data objects are used.
 
 Let's have a look how parameters are transfered from ui to execution:
-# First Ui notifies ui thread about changes in parameters with a signal
-# Ui thread gets data from ui and packs it into data structure
-# Several data structures are then repacked to form the data block for calculation thread
-# This data structure is transfered to Calculation Thread and accepted ans used there.
-# Most probably Calculation Thread will call some Сore code with the same parameters.
+1. First Ui notifies ui thread about changes in parameters with a signal
+1. Ui thread gets data from ui and packs it into data structure
+1. Several data structures are then repacked to form the data block for calculation thread
+1. This data structure is transfered to Calculation Thread and accepted ans used there.
+1. Most probably Calculation Thread will call some Сore code with the same parameters.
 
 If one wants to change or add one parameter he will have to change a lot of places. To aviod this we will have to 
 generate either Ui form parameter class of vica versa.
@@ -20,7 +17,7 @@ generate either Ui form parameter class of vica versa.
 Similar tools to look at (Could happen it will be enough)
 # Autogen - http://www.gnu.org/software/autogen/
 
-h2. -> Plain objects generator 
+## -> Plain objects generator 
 
 This generator is able to generate complicated classes for plain objects (POCO as analog - http://en.wikipedia.org/wiki/Plain_Old_Java_Object).
 It allows the following features:
@@ -31,7 +28,7 @@ It allows the following features:
 # Stream and console printing 
 # Aggregation 
 
-h2. -> Generator work flow
+## -> Generator work flow
 
 # Generator reads config file and searches for a variety of descriptions of the poco objects
 # Reads the POCO structures descriptions constructed from fields, see below.
@@ -39,7 +36,7 @@ h2. -> Generator work flow
 # Consults config to see what outputs should be generated
 # Generates the output
 
-h3. --> Fields 
+### --> Fields 
 
 We want to support so far 3 types of fields:
 
