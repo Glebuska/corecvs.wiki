@@ -15,18 +15,18 @@ If one wants to change or add one parameter he will have to change a lot of plac
 generate either Ui form parameter class of vica versa.
 
 Similar tools to look at (Could happen it will be enough)
-# Autogen - http://www.gnu.org/software/autogen/
+1. Autogen - http://www.gnu.org/software/autogen/
 
 ## -> Plain objects generator 
 
 This generator is able to generate complicated classes for plain objects (POCO as analog - http://en.wikipedia.org/wiki/Plain_Old_Java_Object).
 It allows the following features:
-# Getters and setters
-# Trivial Constructors
-# Visitor pattern
-# Reflection 
-# Stream and console printing 
-# Aggregation 
+1. Getters and setters
+1. Trivial Constructors
+1. Visitor pattern
+1. Reflection 
+1. Stream and console printing 
+1. Aggregation 
 
 ## -> Generator work flow
 
@@ -40,34 +40,34 @@ It allows the following features:
 
 We want to support so far 3 types of fields:
 
-# Simple data fields that have Qt Ui directly corresponding to them 
-## Boolean field (QCheckBox and QRadioButton)
-## Integer field (QSpinBox)
-## Double  field (QDoubleSpinBox)
-## Integer (enum) field (QComboBox)
-## String field (QLineEdit)
-## Collections (!) 
-# Common Data types from core
-## Vector2dd
-## Vector3dd
-# Other POCO object fields
+1. Simple data fields that have Qt Ui directly corresponding to them 
+1.1. Boolean field (QCheckBox and QRadioButton)
+1.1. Integer field (QSpinBox)
+1.1. Double  field (QDoubleSpinBox)
+1.1. Integer (enum) field (QComboBox)
+1.1. String field (QLineEdit)
+1.1. Collections (!) 
+1. Common Data types from core
+1.1. Vector2dd
+1.1. Vector3dd
+1. Other POCO object fields
 
 Let's for example have a look at integer field. This type of field is predefined. 
 This type of field has predefined a corresponding ui - QSpinBox
 It also has some properties.
-# Name
-# Minimum value
-# Maximum value
-# Default value
-# Comment (corresponds to tooltip in Widget)
+1. Name
+1. Minimum value
+1. Maximum value
+1. Default value
+1. Comment (corresponds to tooltip in Widget)
 
 Same for double field.
 
 For boolean or string field:
-# Name
-# Default value
-# Widget type (QCheckBox or QRadioButton). If omitted, QCheckBox is used.
-# Comment (corresponds to tooltip in Widget)
+1. Name
+1. Default value
+1. Widget type (QCheckBox or QRadioButton). If omitted, QCheckBox is used.
+1. Comment (corresponds to tooltip in Widget)
 
 Enum field has also list of specific names and comments for the enum elements
 
