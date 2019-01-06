@@ -41,12 +41,12 @@ It allows the following features:
 We want to support so far 3 types of fields:
 
 1. Simple data fields that have Qt Ui directly corresponding to them 
-  1. Boolean field (QCheckBox and QRadioButton)
-  1. Integer field (QSpinBox)
-  1. Double  field (QDoubleSpinBox)
-  1. Integer (enum) field (QComboBox)
-  1. String field (QLineEdit)
-  1. Collections (!) 
+   * Boolean field (QCheckBox and QRadioButton)
+   * Integer field (QSpinBox)
+   * Double  field (QDoubleSpinBox)
+   * Integer (enum) field (QComboBox)
+   * String field (QLineEdit)
+   * Collections (!) 
 1. Common Data types from core
 1.1. Vector2dd
 1.1. Vector3dd
