@@ -30,11 +30,11 @@ It allows the following features:
 
 ## -> Generator work flow
 
-# Generator reads config file and searches for a variety of descriptions of the poco objects
-# Reads the POCO structures descriptions constructed from fields, see below.
-# Checks structure integrity, for all referenced classes to be defined.
-# Consults config to see what outputs should be generated
-# Generates the output
+1. Generator reads config file and searches for a variety of descriptions of the poco objects
+1. Reads the POCO structures descriptions constructed from fields, see below.
+1. Checks structure integrity, for all referenced classes to be defined.
+1. Consults config to see what outputs should be generated
+1. Generates the output
 
 ### --> Fields 
 
@@ -72,19 +72,19 @@ For boolean or string field:
 Enum field has also list of specific names and comments for the enum elements
 
 
-h3. --> Parameters generator sources 
+### --> Parameters generator sources 
 
 There are several sources of the plain object data information
 
-h4. ---> *.ui Input
+#### ---> *.ui Input
 
 The plain object can be generated form the qt .ui file (not implemented yet)
 
-h4. ---> Plain text Input
+#### ---> Plain text Input
 
 Some simple form for very simple primitive classes (not implemented yet)
 
-h4. ---> *.xml Input
+#### ---> *.xml Input
 
 We can generate this class form the simple xml description 
 All we need is a name of class and the list of the fields, for each of them we need its type and its default value. For example the following XML can be used
@@ -137,7 +137,7 @@ All we need is a name of class and the list of the fields, for each of them we n
 </code></pre>
 
 
-h4. ---> Mapping formats
+#### ---> Mapping formats
 
 As you can see sometimes it is possible to include one class fields into the other, also it is possible to rename the fields and exclude some of them
 
@@ -174,16 +174,16 @@ As you can see sometimes it is possible to include one class fields into the oth
 </poco>
 </code></pre>
 
-h3. --> Possible outputs
+### --> Possible outputs
 
-h4. ---> Simple C class
+#### ---> Simple C class
 
 POCO objects can appear as a result of config file processing as in current implementation of paramGenerator
 
 
 Class can optionally switch on and off 
-# Default constructor 
-# getters/setters vs. public fields
+1. Default constructor 
+1. getters/setters vs. public fields
 
 <pre><code class="xml">
     Example()
@@ -320,13 +320,13 @@ template<class VisitorType>
 };
 </pre>
 
-h2. -> Visitors 
+## -> Visitors 
 
 As you can see above we have several default visitors.
-# Default setter
-# Stream printer
-# QSettings getter and setter
-# XML getter and setter
+1. Default setter
+1. Stream printer
+1. QSettings getter and setter
+1. XML getter and setter
 
 <pre><code class="cpp">
 class DefaultSetter
@@ -373,7 +373,7 @@ public:
 </code></pre>
 
 
-h2. -> Unsolved problems
+## -> Unsolved problems
 
-# Visitors design is overcomplicated, writer visitor don't need default field.
-# Signals and slots so far are not clear
+1. Visitors design is overcomplicated, writer visitor don't need default field.
+1. Signals and slots so far are not clear
