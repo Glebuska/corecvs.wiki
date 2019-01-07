@@ -31,3 +31,13 @@
 * Sabrina Musatian
 
 ## Students 2018
+
+* Vladimir Maltsev
+* Спирин Егор
+* Наталья Пономарева
+* Алексей Черепанов
+* Nikita Mishin
+* Mark Kovalev
+* Настя Нижарадзе	
+* Sergey Skaredov
+* Пермяков М. П.
