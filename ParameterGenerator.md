@@ -194,7 +194,7 @@ Class can optionally switch on and off
 </code></pre>
 
 
-h4. ---> OpenGL style accessors
+#### ---> OpenGL style accessors
 
 This type accessors are for easy interfacing other languages without overloading functions and exposing all parameters in runtime.
 
@@ -214,7 +214,7 @@ This type accessors are for easy interfacing other languages without overloading
     double getParameterd(ParameterId parameterName);
 </code></pre>
 
-h4. ---> Сlass with reflection
+#### ---> Сlass with reflection
 
 Each class stores a static list of the fields with corresponding properties [[ParameterGenerator#--Fields]] and some properties
 dependent on the generated class such as the offset to the field. 
@@ -222,7 +222,7 @@ Reflection allows to have better visitor classes giving them the ability to seri
 
 /tools/generatorConcept/reflection.h
 
-h4. ---> Qt Ui
+#### ---> Qt Ui
 
 This example is in template format [[ParameterGenerator#- Patterns]]
 
@@ -263,7 +263,7 @@ $forall fields {
 }
 </code></pre>
 
-h2. -> Patterns
+## -> Patterns
 
 Generator will change it's way of code generation. Before that it used сout to generate code.
 It was an ugly way, because the generated code structure was obscure.
