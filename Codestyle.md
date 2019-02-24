@@ -12,7 +12,7 @@ Reason for this is that the author of the code could use indentation as a way to
 
 ## Line endings
 
-CoreCvs uses UNIX line endings ("\n").
+CoreCVS uses UNIX line endings ("\n").
 
 ## File nameing
 
