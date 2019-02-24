@@ -28,9 +28,9 @@ Example:
 
 * Classes and structures should be named starting with capital letter, using CamelCase. It is discouraged to use prefixes such as **T**Class, **C**Type, etc.
 * Functions and methods should be named starting with lower case letter, using CamelCase.
-** Only exception here are static methods that return the class instance. Because they are semantically close to named constructors, they are also named starting with capital letter.
+* * Only exception here are static methods that return the class instance. Because they are semantically close to named constructors, they are also named starting with capital letter.
 * Variables are always named starting with lower case letter. This incluedes local variables, global variables and parameters. 
-** In the classes that implements mathematical notions it is fine to use mathematical notation. I.e - it is fine to name Matrix **A** and distinguish it from the matrix element **a**.
+* * In the classes that implements mathematical notions it is fine to use mathematical notation. I.e - it is fine to name Matrix **A** and distinguish it from the matrix element **a**.
 
 ## Expression and language construction sequence
 
