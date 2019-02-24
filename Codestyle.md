@@ -43,11 +43,11 @@ Example:
 * Unary, binary and ternary operators should be surrounded by whitespace.
 
 Example
-> for (int i = 0; i < 10; i++) {
->     printf("Num=%d\n", i);
-> }
+    for (int i = 0; i < 10; i++) {
+        printf("Num=%d\n", i);
+    }
 
-Следует избегать делать строки длинее 120 символов. Это почти всегда возможно и оправдано.
+Avoid creating code lines longer than 120 symbols
 
 ## Exceptions
 
@@ -63,4 +63,3 @@ So:
 
 ## Git usage
 
-Приватные ветки которые можно отводить свободно в неограниченом количестве можно класть свои промежуточные коммиты
