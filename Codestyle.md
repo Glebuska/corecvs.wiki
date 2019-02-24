@@ -1,17 +1,18 @@
-h1. Стиль кодирования
+h1. Code-style
 
-Стиль кодирования призван унифицировать написание кода, упростить поддержку и навигацию по коду.
-Стиль кодирования обязателен для исполнения в тех случаях, когда его использование не наносит прямого вреда пониманию коду.
+Code-style is established to unify core creation, simplify support and navigation.
+Code-style is mandatory in all cases, except for the situation when is directly reduces readability and the ability to understand code.
 
-h2. Табуляция
+h2. Tabulation
 
-В С/С++ файлах используется отступ образованный 4мы пробелами. Табы запрещены в исходных файлах всех форматов, где они явно не требуются (например Makefile)
+In С/С++ files indentation of 4 whitespaces should be used in most cases. It is allowed to indent and beautify code, tables, lists with additional spaces if it improves readability.
+Tabulations (\t) are prohibited in all source code files, except for the ones that need it (i.e. Makefile)
+
 Причина для такого решения - автор в отступах иногда передает часть семантики кода, и необходимо сохранять ее вне зависимости от размера отступа у читающего код.
-Edit this section
 
-h2. Переводы строк
+h2. Line feeds
 
-В проекте используются UNIX переводы строк.
+CoreCvs uses UNIX line feeds.
 
 h2. Именование файлов
 
