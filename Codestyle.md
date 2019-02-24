@@ -43,9 +43,11 @@ Example:
 * Unary, binary and ternary operators should be surrounded by whitespace.
 
 Example
-    for (int i = 0; i < 10; i++) {
-        printf("Num=%d\n", i);
-    }
+```c++
+for (int i = 0; i < 10; i++) {
+    printf("Num=%d\n", i);
+}
+```
 
 Avoid creating code lines longer than 120 symbols
 
