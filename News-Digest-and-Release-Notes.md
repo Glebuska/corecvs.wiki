@@ -1,4 +1,10 @@
-# 2018 year updates and news
+# JAN/FEB 2019
+ * V4L2 capture is now independent of Qt
+ * Staring Cmake integration. One could monitor progress at [Issue](https://github.com/PimenovAlexander/corecvs/issues/36)
+ * Codestyle draft created [Codestyle](https://github.com/PimenovAlexander/corecvs/wiki/Codestyle)
+
+
+# Passed 2018 year updates and news
  * In core support for TGA 24 bit format
  * Preliminary support for in core trivial SVG parsing
  * In core loading of OBJ format extended
