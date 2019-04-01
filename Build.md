@@ -29,7 +29,7 @@ sudo apt-get install libavcodec-dev libavutil-dev libavformat-dev libswscale-dev
 
 * You will also need to either build Google Test (http://askubuntu.com/questions/145887/why-no-library-files-installed-for-google-test), or switch off all tests. Let's review your options
 
-1. Install gest in the system (not ideal)
+1. Install gtest in the system (not ideal)
 <pre> 
 sudo apt-get install libgtest-dev cmake
 cd /usr/src/gtest
@@ -61,6 +61,12 @@ After this - cvs-open.pro would find it.
 <pre>qmake -r && make</pre>
 Or on all cores
 <pre>qmake -r && make -j</pre>
+
+## Third-party libraries 
+
+### OpenCV
+   Currently we support OpenCV 3.X
+   You could either build it yourself or install from repository 
 
 ## Tips for building with QtCreator
 
