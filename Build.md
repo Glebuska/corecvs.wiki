@@ -55,6 +55,8 @@ cd ./siblings
 
 After this - cvs-open.pro would find it.
 
+* If you need OpenCV follow this guide - [OpenCV guide](https://github.com/PimenovAlexander/corecvs/wiki/OpenCV) 
+
 3. Disable tests on cvs-open.pro (discouraged)
 * Configuration is stored in file cvs-config.pri. Please edit it according to how you want to build the project
 * Enter the root directory of the code enter
