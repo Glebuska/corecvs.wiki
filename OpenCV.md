@@ -3,6 +3,8 @@
 * Please don't use openCV if you don't need it.
 * Please use OpenCV if you feel you need it.
 
+OpenCV 3.X is supported. OpenCV 2.X support is discontinued.
+
 ## Instructions
 
 Before we begin choose preferred install path. I recommend /opt/opencv-3.4.6.
@@ -35,7 +37,7 @@ export OPENCV_PATH=/opt/opencv-3.4.6
 qmake -r
 make -j 12
 ```
-You should see during qmake phase
+You should see the following during qmake phase
 ```
 Project MESSAGE: Compiling with OpenCV from /opt/opencv-3.4.6
 Project MESSAGE: Using OpenCV 3.x
@@ -45,6 +47,7 @@ Well you are done now. Don't forget to do
 ```bash
 export LD_LIBRARY_PATH=/opt/opencv-3.4/lib/:$LD_LIBRARY_PATH
 ```
-before calling opencv dependant applications.
-Alternatively you could either put it in you ~/.bashrc or make your install system-wide by modifing /etc/ld.so.conf.d/*
+before calling OpenCV dependent applications.
+
+Alternatively you could either put it in you ~/.bashrc or make your install system-wide by modifying /etc/ld.so.conf.d/*
 
