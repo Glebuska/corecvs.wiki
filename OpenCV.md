@@ -20,7 +20,7 @@ cd build
 cmake -DWITH_PNG=false -D CMAKE_BUILD_TYPE=RELEASE -D CMAKE_INSTALL_PREFIX=/opt/opencv-3.4.6 ..
 
 # Use all your cores
-make -j 8 
+make -j 12 
 
 # You can use checkinstall. Or we can just install it
 sudo make install
@@ -32,10 +32,18 @@ Before build make sure with_opencv in cvs-open.pri
 ```bash
 export OPENCV_PATH=/opt/opencv-3.4.6
 qmake -r
-make -j 6
+make -j 12
 ```
-You should see 
+You should see during qmake phase
 ```
 Project MESSAGE: Compiling with OpenCV from /opt/opencv-3.4.6
 Project MESSAGE: Using OpenCV 3.x
 ```
+
+Well you are done now. Don't forget to do 
+```bash
+export LD_LIBRARY_PATH=/opt/opencv-3.4/lib/:$LD_LIBRARY_PATH
+```
+before calling opencv dependant applications.
+Alternatively you could either put it in you ~/.bashrc or make your install system-wide by modifing /etc/ld.so.conf.d/*
+
