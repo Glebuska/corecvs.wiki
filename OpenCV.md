@@ -4,11 +4,10 @@
 
 ## Instuctions
 
-`
+```bash
 mkdir -p ~/3rd_party/opencv
 cd ~/3rd_party/opencv
 wget https://codeload.github.com/opencv/opencv/zip/3.4.6 -O opencv-3.4.6.zip
 unzip opencv-3.4.6.zip 
 cd opencv-3.4.6/
-
-`
+```
