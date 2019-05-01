@@ -29,7 +29,7 @@ sudo make install
 
 Done. Your data is set. You need to refer it during build and run.
 
-Before build make sure with_opencv in cvs-open.pri
+Before build make sure with_opencv in switched on in cvs-open.pri
 ```bash
 export OPENCV_PATH=/opt/opencv-3.4.6
 qmake -r
