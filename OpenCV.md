@@ -1,6 +1,7 @@
 # Building OpenCV for compatibly with CoreCVS
 
-  Please don't use openCV if you don't need it. Please use OpenCV if you feel you need it.
+* Please don't use openCV if you don't need it.
+* Please use OpenCV if you feel you need it.
 
 ## Instructions
 
