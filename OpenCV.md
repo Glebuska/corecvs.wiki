@@ -6,7 +6,7 @@
 ## Instructions
 
 Before we begin choose preferred install path. I recommend /opt/opencv-3.4.6.
-You would need ~4.6G of space.
+You would need ~4.6G of space during build and ~130Mb for binaries.
 
 ```bash
 mkdir -p ~/3rd_party/opencv
