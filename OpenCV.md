@@ -4,6 +4,7 @@
 * Please use OpenCV if you feel you need it.
 
 OpenCV 3.X is supported. OpenCV 2.X support is discontinued.
+Info about nonfree support could be found here - https://elbauldelprogramador.com/en/how-to-compile-opencv3-nonfree-part-from-source/#2-download-and-unpack-nonfree-part
 
 ## Instructions
 
