@@ -33,7 +33,7 @@ sudo apt-get install libavcodec-dev libavutil-dev libavformat-dev libswscale-dev
 
 * QScript 
   If you get error with qscript module you can
-  1. Add following packages <pre> sudo apt-get install qtscript-tools qtscript-tools </pre>
+  1. Add following packages <pre> sudo apt-get install qtscript-tools qtscript5-dev </pre>
   2. Remove qscript from options i.e in cvs-config.pri comment out "with_qscript". After this you would need to clean and rebuild.
 
 * You will also need to either build Google Test (http://askubuntu.com/questions/145887/why-no-library-files-installed-for-google-test), or switch off all tests. Let's review your options
