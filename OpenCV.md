@@ -32,7 +32,11 @@ sudo make install
 
 Done. Your data is set. You need to refer it during both build and run stages.
 
-Before build make sure **with_opencv** in switched on in cvs-open.pri
+## Building CoreCVS with Opencv
+
+Return to CVS build repository (setup instructions - https://github.com/PimenovAlexander/corecvs/wiki/Build)
+Before build make sure **with_opencv** in switched on in cvs-config.pri
+
 ```bash
 export OPENCV_PATH=/opt/opencv-3.4.6
 qmake -r
