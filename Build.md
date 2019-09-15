@@ -17,10 +17,19 @@ sudo apt-get install qt5-default qt5-qmake gcc g++
 sudo apt-get install libqt5serialport5-dev
 </pre> 
 * Optional prerequisites. I recommend installing them, otherwise you will have to switch them off in cvs-config.pri file.
+
+Ubuntu Xenial
 <pre> 
 sudo apt-get install libtbb-dev libcv-dev libhighgui-dev graphviz valgrind libxtst-dev
 sudo apt-get install libavcodec-dev libavutil-dev libavformat-dev libswscale-dev
 </pre> 
+
+Ubuntu Cosmic 18.10
+<pre> 
+sudo apt-get install libtbb-dev libopencv-*3.* graphviz valgrind libxtst-dev
+sudo apt-get install libavcodec-dev libavutil-dev libavformat-dev libswscale-dev
+</pre> 
+
 
 * QScript 
   If you get error with qscript module you can
