@@ -1,8 +1,9 @@
 # Instruction how to build a project
 
-
-
 ## Linux 
+
+A word on prerequisites. Core of the project has no dependances and should work with C++14. Only prerequisite would be qmake. However if you only need core, you would have to comment out all the other sub-projects. 
+
 * Get git 
 <pre>sudo apt-get install git</pre>
 * Clone the repository 
@@ -16,6 +17,13 @@ git clone https://github.com/PimenovAlexander/corecvs.git .
 sudo apt-get install qt5-default qt5-qmake gcc g++ 
 sudo apt-get install libqt5serialport5-dev
 </pre> 
+
+* Optional prerequisites. I recommend installing them, it they are awalibale they would be used autmomatically, in case you force them off in cvs-config.pri
+
+<pre> 
+sudo apt-get install libjpeg-dev libpng-dev
+</pre>
+
 * Optional prerequisites. I recommend installing them, otherwise you will have to switch them off in cvs-config.pri file.
 
 Ubuntu Xenial
