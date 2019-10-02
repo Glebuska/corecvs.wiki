@@ -7,22 +7,18 @@ A word on prerequisites. Core of the project has no dependances and should work 
 * Get git 
 <pre>sudo apt-get install git</pre>
 * Clone the repository 
-<pre>
-mkdir student
+
+<pre>mkdir student
 cd student
-git clone https://github.com/PimenovAlexander/corecvs.git .
-</pre>
+git clone https://github.com/PimenovAlexander/corecvs.git .</pre>
+
 * Check if you have prerequisites installed (Qt should be Qt5)
-<pre> 
-sudo apt-get install qt5-default qt5-qmake gcc g++ 
-sudo apt-get install libqt5serialport5-dev
-</pre> 
+<pre>sudo apt-get install qt5-default qt5-qmake gcc g++ 
+sudo apt-get install libqt5serialport5-dev</pre> 
 
 * Optional prerequisites. I recommend installing them, it they are awalibale they would be used autmomatically, in case you force them off in cvs-config.pri
 
-<pre> 
-sudo apt-get install libjpeg-dev libpng-dev
-</pre>
+<pre>sudo apt-get install libjpeg-dev libpng-dev</pre>
 
 * Optional prerequisites. I recommend installing them, otherwise you will have to switch them off in cvs-config.pri file.
 
