@@ -1,6 +1,11 @@
-Image capture is done by abstract fabric that uses address string to select data provider.
+# Introduction
 
-Currently used providers
+Typical interface to capture images either synchronously or asynchronously that out library uses is called 
+[ImageCaptureInterface](https://github.com/PimenovAlexander/corecvs/blob/8c640c092c65c4ae37ed094e763f2680613c2fe0/core/framesources/imageCaptureInterface.h) or its wrapper ImageCaptureInteraceQt
+
+Image capture usually created by abstract fabric that uses address string to select data provider.
+
+## Currently used providers
 Here are the supported frame sources.
 
     file: (In core)
@@ -18,7 +23,7 @@ Here are the supported frame sources.
     rtsp: (Provided by LibAVCodec)
 
 
--- > PREC
+## PREC
 
 Usage
 
@@ -35,49 +40,48 @@ Examples:
 
 You can specify the delay between frames, simulating different FPS. There are two ways to do it
 
-`./vimouse prec:../data/pair/image%04d_c%d.pgm,1/10`
-`./vimouse prec:../data/pair/image%04d_c%d.pgm,100ms`
+`./bin/recorder prec:../data/pair/image%04d_c%d.pgm,1/10`
+`./bin/recorder prec:../data/pair/image%04d_c%d.pgm,100ms`
 
-Edit this section
--- > DSHOW
+## DSHOW
 
 Examples
 
-`virecorder.exe dshow:0,1:1/30:800x600`
-`virecorder.exe dshow:0,1:1/30:fjpeg:1280x720`
+`recorder.exe dshow:0,1:1/30:800x600`
+`recorder.exe dshow:0,1:1/30:fjpeg:1280x720`
 
-Recomended:
-`   vimouse.exe dshow:0,1:1/30:fjpeg:960x544`
+Recommended:
+`   recorder.exe dshow:0,1:1/30:fjpeg:960x544`
 
 Note you should precisely specify the right parameters, DShow won't adopt to the nearest ones.
 
--- > DSHOWD
+## DSHOWD
 
 This is useful with Black China camera.
-`./bin/vimouse dshowd:0:1/30:rc`
+`./bin/recorder dshowd:0:1/30:rc`
 
--- > V4L2
+## V4L2
 
 This works only for Linux
 
-`./bin/vimouse v4l2:/dev/video0,/dev/video1:1/30:fjpeg:640x480`
-`./bin/vimouse v4l2:/dev/video0,/dev/video1:1/30:yuyv:640x480`
+`./bin/recorder v4l2:/dev/video0,/dev/video1:1/30:fjpeg:640x480`
+`./bin/recorder v4l2:/dev/video0,/dev/video1:1/30:yuyv:640x480`
 
 Single camera
-`./bin/vimouse v4l2:/dev/video0`  
+`./bin/recorder v4l2:/dev/video0`  
 
 
--- > V4L2D
+## V4L2D
 
 This works only for Linux. This is useful with Black China camera.
 
-`./bin/vimouse v4l2d:/dev/video0:1/30:640x480:rc`
-`./bin/vimouse v4l2d:/dev/video0:1/30:640x480:rcf`
+`./bin/recorder v4l2d:/dev/video0:1/30:640x480:rc`
+`./bin/recorder v4l2d:/dev/video0:1/30:640x480:rcf`
 
-`./bin/vimouse v4l2d:/dev/video0:1/30:1280x480:sbs`
+`./bin/recorder v4l2d:/dev/video0:1/30:1280x480:sbs`
 
 Edit this section
--- > UEYE
+## UEYE
 
 More info here
 
