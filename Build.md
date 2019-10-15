@@ -19,6 +19,7 @@ sudo apt-get install libqt5serialport5-dev</pre>
 * Optional prerequisites. I recommend installing them, it they are awalibale they would be used autmomatically, in case you force them off in cvs-config.pri
 
 <pre>sudo apt-get install libjpeg-dev libpng-dev</pre>
+<pre>sudo apt-get install libopenblas-dev liblapacke-dev</pre>
 
 * Optional prerequisites. I recommend installing them, otherwise you will have to switch them off in cvs-config.pri file.
 
