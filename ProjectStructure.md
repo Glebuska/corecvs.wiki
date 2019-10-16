@@ -1,10 +1,12 @@
 # Project Structure
 
+Project is subdivided in the set of subfolders, each contains 
+
 ## Core
 Main part of the library, it contains primitives that are related to computer vision, computer graphics a bit on computational math. For more details have a look at core sub directories.
 
 Requirements:
-  None
+  None. This is a major design point. Core has no mandatory dependence, except for C++ stdlib.
 Optional Requirements:
 1. TBB (libtbb-dev)
 2. OpenBLAS/LAPAKE (libopenblas-dev, liblapake-dev)
@@ -33,6 +35,7 @@ This directory contains functions that are only relevant with corresponding libr
 
 ### OpenCV
 This sub-project contains code to interface with classical OpenCV library. You can switch OpenCV requirement off by unsetting _with_opencv_ from config.pri
+
 Requirements:
 1. **Core**
 2. OpenCV (instruction how to build one - https://github.com/PimenovAlexander/corecvs/wiki/OpenCV)
@@ -40,7 +43,21 @@ Optional Requirements:
   None
 
 ### LibJpeg
+Loosely coupled subproject that implements BufferLoader wrapper over LibJpeg library. Image loaders and savers are more like static plugins for corecvs applications. For usage refer to fileloader test.
+
+Requirements:
+1. **Core**
+2. Libjpeg (libjpeg-dev)
+Optional Requirements:
+  None
 
 ### LibPNG
+Loosely coupled subproject that implements BufferLoader wrapper over LibPng library. Image loaders and savers are more like static plugins for corecvs applications. For usage refer to fileloader test.
+
+Requirements:
+1. **Core**
+2. Libpng (libpng-dev)
+Optional Requirements:
+  None
 
 ## Utils
