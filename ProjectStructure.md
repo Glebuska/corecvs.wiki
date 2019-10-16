@@ -38,7 +38,7 @@ This sub-project contains code to interface with classical OpenCV library. You c
 
 Requirements:
 1. **Core**
-2. OpenCV (instruction how to build one - https://github.com/PimenovAlexander/corecvs/wiki/OpenCV)
+2. OpenCV (instruction how to build one - [OpenCV](https://github.com/PimenovAlexander/corecvs/wiki/OpenCV) )
 Optional Requirements:
   None
 
