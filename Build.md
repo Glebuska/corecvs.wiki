@@ -108,8 +108,13 @@ CMake allows you to configure your build. Type <pre>ccmake .</pre> in root direc
  *  with_sse4_2                - allow the compiler and our code to use SSE 4.2 instructions. Only works when WITH_CUSTOM_CONFIGURATION is ON
  *  with_avx                   - allow the compiler and our code to use AVX instructions. Only works when WITH_CUSTOM_CONFIGURATION is ON
  *  with_avx2                  - allow the compiler and our code to use AVX 2 instructions. Only works when WITH_CUSTOM_CONFIGURATION is ON
- *  TBB_DIR                    - location of TBB (Intel thread building blocks). Use TBB_DIR-NOTFOUND if you don't want to use it
- *  OpenBlas_DIR               - location of BLAS (OpenBlas or MKL). Use OpenBlas_DIR-NOTFOUND if you don't want to use it
+ *  USE_TBB                    - whether should use TBB (Intel thread building blocks)
+ *  USE_OPENBLAS               - whether should use BLAS (OpenBlas or MKL)
+ *  USE_OPENCV                 - whether should use OpenCV
+ *  USE_AVCODEC                - whether should use Avcodec
+ *  USE_LIBGPEG                - whether should use LibJpeg
+ *  USE_LIBPNG                 - whether should use LibPng
+ *  WITH_OPENGL                - whether should use OpenGL
 
 ## Cleanup
 
