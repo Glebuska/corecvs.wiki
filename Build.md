@@ -2,6 +2,8 @@
 
 ## Linux 
 
+### Prerequisite
+
 A word on prerequisites. Core of the project has no dependances and should work with C++14. Only prerequisite would be qmake. However if you only need core, you would have to comment out all the other sub-projects. 
 
 * Get git 
@@ -71,6 +73,10 @@ After this - cvs-open.pro would find it.
 
 3. Disable tests on cvs-open.pro (discouraged)
 * Configuration is stored in file cvs-config.pri. Please edit it according to how you want to build the project
+
+
+### Command Line Building
+
 * Enter the root directory of the code enter
 <pre>qmake -r && make</pre>
 Or on all cores
