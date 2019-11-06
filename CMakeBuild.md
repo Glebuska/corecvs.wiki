@@ -1,0 +1,130 @@
+# Instruction how to build a project
+
+## Linux 
+
+A word on prerequisites. Core of the project has no dependances and should work with C++14. Only prerequisite would be qmake. However if you only need core, you would have to comment out all the other sub-projects. 
+
+* Get git 
+<pre>sudo apt-get install git</pre>
+* Clone the repository 
+
+<pre>mkdir student
+cd student
+git clone https://github.com/PimenovAlexander/corecvs.git .</pre>
+
+* Check if you have prerequisites installed (Qt should be Qt5)
+<pre>sudo apt-get install qt5-default qt5-qmake gcc g++ 
+sudo apt-get install libqt5serialport5-dev</pre> 
+
+* Optional prerequisites. I recommend installing them, it they are awalibale they would be used autmomatically.
+
+<pre>sudo apt-get install libjpeg-dev libpng-dev</pre>
+<pre>sudo apt-get install libopenblas-dev liblapacke-dev</pre>
+
+* Optional prerequisites. I recommend installing them, otherwise you will have to switch them off using CMake GUI.
+
+Ubuntu Xenial
+<pre> 
+sudo apt-get install libtbb-dev libcv-dev libhighgui-dev graphviz valgrind libxtst-dev
+sudo apt-get install libavcodec-dev libavutil-dev libavformat-dev libswscale-dev
+</pre> 
+
+Ubuntu Cosmic 18.10
+<pre> 
+sudo apt-get install libtbb-dev libopencv-*3.* graphviz valgrind libxtst-dev
+sudo apt-get install libavcodec-dev libavutil-dev libavformat-dev libswscale-dev
+</pre> 
+
+
+* QScript 
+
+  If you get error with qscript module you can add following packages
+  <pre> sudo apt-get install qtscript-tools qtscript5-dev </pre>
+
+* You will also need to either build Google Test (http://askubuntu.com/questions/145887/why-no-library-files-installed-for-google-test), or switch off all tests. Let's review your options
+
+1. Install gtest in the system (not ideal)
+<pre> 
+sudo apt-get install libgtest-dev cmake
+cd /usr/src/gtest
+sudo cmake .
+sudo make
+sudo mv libg* /usr/lib/
+</pre> 
+
+2. Clone gtest inside our repo (recommended)
+So far it is not submodule for political reasons. You may do it submodule in your fork.
+<pre> 
+mkdir -P siblings
+cd ./siblings
+git clone https://github.com/google/googletest.git 
+cp -r googletest/googletest gtest
+</pre> 
+
+Alternatively
+<pre> 
+cd ./siblings
+./clone_gtest.sh
+</pre> 
+
+After this - CMake would find it.
+
+* Enter the root directory of the code enter
+<pre>
+mkdir build
+cd build
+cmake ..
+cd ..
+make
+</pre>
+Or on all cores
+<pre>
+mkdir build
+cd build
+cmake ..
+cd ..
+make -j
+</pre>
+
+* Note that building with all cores may cause UI frees and performance degradations on some platforms, so you might want to use
+<pre>
+make -j{number of your cores - 1}
+</pre>
+as the last step
+
+## Third-party libraries 
+
+### OpenCV
+   Currently we support OpenCV 3.X
+   You could either build it yourself or install from repository - [OpenCV guide](https://github.com/PimenovAlexander/corecvs/wiki/OpenCV) 
+
+## Manual build configuration
+
+CMake allows you to configure your build. Type <pre>ccmake .</pre> in root directory to see the options; hit <pre>t</pre> to see advanced options.
+ *  WITH_CUSTOM_CONFIGURATION  - manually specify the instruction set to be used in generated code. When OFF, configuration will be auto-detected
+ *  with_sse                   - allow the compiler and our code to use SSE instructions. Only works when WITH_CUSTOM_CONFIGURATION is ON
+ *  with_sse3                  - allow the compiler and our code to use SSE 3 instructions. Only works when WITH_CUSTOM_CONFIGURATION is ON
+ *  with_sse4_1                - allow the compiler and our code to use SSE 4.1 instructions. Only works when WITH_CUSTOM_CONFIGURATION is ON
+ *  with_sse4_2                - allow the compiler and our code to use SSE 4.2 instructions. Only works when WITH_CUSTOM_CONFIGURATION is ON
+ *  with_avx                   - allow the compiler and our code to use AVX instructions. Only works when WITH_CUSTOM_CONFIGURATION is ON
+ *  with_avx2                  - allow the compiler and our code to use AVX 2 instructions. Only works when WITH_CUSTOM_CONFIGURATION is ON
+ *  USE_TBB                    - whether should use TBB (Intel thread building blocks)
+ *  USE_OPENBLAS               - whether should use BLAS (OpenBlas or MKL)
+ *  USE_OPENCV                 - whether should use OpenCV
+ *  USE_AVCODEC                - whether should use Avcodec
+ *  USE_LIBGPEG                - whether should use LibJpeg
+ *  USE_LIBPNG                 - whether should use LibPng
+ *  WITH_OPENGL                - whether should use OpenGL
+
+## Cleanup
+
+Cleaning might sometimes help to fix creepy errors. Options include:
+ * **Caution.** Burn all non committed and not belonging to work copy to the ground.
+   <pre>git clean -dfx</pre>
+ * rm -rf build
+
+## Mac
+Similar steps might work. The configuration will be auto-detected
+
+## Windows
+Similar steps might work. The configuration will not be auto-detected, you may want to configure the processor architecture manually

@@ -1,5 +1,7 @@
 # Instruction how to build a project
 
+New way to build avaliable here [CMakeBuild]
+
 ## Linux 
 
 ### Prerequisite
