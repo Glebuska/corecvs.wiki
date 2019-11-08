@@ -3,7 +3,7 @@
 ## CI
 
   Continuous integration is partially supported for this build using Github Actions. 
-  Please check [Status](https://github.com/PimenovAlexander/corecvs/actions) for the build. If the build is ok, most probably problem is on your side.
+  Please check [Status](https://github.com/PimenovAlexander/corecvs/actions) for the build. If the build is ok, most probably problem is on your side. You can use [workflow scripts](https://github.com/PimenovAlexander/corecvs/tree/master_cmake/.github/workflows) as a reference 
   
   Build status for [master_cmake](https://github.com/PimenovAlexander/corecvs/tree/master_cmake) branch without OpenCV built with [ccpp.yaml](https://github.com/PimenovAlexander/corecvs/blob/master_cmake/.github/workflows/ccpp.yaml)
 
@@ -12,10 +12,14 @@
 
 ## Linux 
 
-A word on prerequisites. Core of the project has no dependances and should work with C++14. Only prerequisite would be qmake. However if you only need core, you would have to comment out all the other sub-projects. 
+A word on prerequisites. Core of the project has no dependances and should work with C++14. Only prerequisite would be cmake. However if you only need core, you would have to comment out all the other sub-projects. 
 
 * Get git 
 <pre>sudo apt-get install git</pre>
+
+* Get cmake
+<pre>sudo apt-get install cmake</pre>
+
 * Clone the repository 
 
 <pre>mkdir student
