@@ -1,6 +1,6 @@
 # Instruction how to build a project
 
-~~NOTE~~ CoreCVS is in process of migration to [cmake](cmake.org). New way of building is available at branch master_cmake. For the guide please see - [CMakeBuild](https://github.com/PimenovAlexander/corecvs/wiki/CMakeBuild)
+~~NOTE~~ CoreCVS is in process of migration to [cmake](http://cmake.org). New way of building is available at branch master_cmake. For the guide please see - [CMakeBuild](https://github.com/PimenovAlexander/corecvs/wiki/CMakeBuild)
 
 ## Linux 
 
