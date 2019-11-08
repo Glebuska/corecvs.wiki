@@ -30,12 +30,16 @@ git clone https://github.com/PimenovAlexander/corecvs.git .</pre>
 <pre>sudo apt-get install qt5-default qt5-qmake gcc g++ 
 sudo apt-get install libqt5serialport5-dev</pre> 
 
-* Optional prerequisites. I recommend installing them, it they are awalibale they would be used autmomatically.
+### Optional prerequisites. 
+
+I recommend installing them, it they are available they would be used automatically.
 
 <pre>sudo apt-get install libjpeg-dev libpng-dev</pre>
 <pre>sudo apt-get install libopenblas-dev liblapacke-dev</pre>
 
-* Optional prerequisites. I recommend installing them, otherwise you will have to switch them off using CMake GUI.
+### Optional prerequisites II. 
+
+I recommend installing them, otherwise you will have to switch them off using CMake GUI.
 
 Ubuntu Xenial
 <pre> 
@@ -50,40 +54,16 @@ sudo apt-get install libavcodec-dev libavutil-dev libavformat-dev libswscale-dev
 </pre> 
 
 
-* QScript 
+### QScript 
 
   If you get error with qscript module you can add following packages
   <pre> sudo apt-get install qtscript-tools qtscript5-dev </pre>
 
-* You will also need to either build Google Test (http://askubuntu.com/questions/145887/why-no-library-files-installed-for-google-test), or switch off all tests. Let's review your options
+### You will also need to build Google Test (http://askubuntu.com/questions/145887/why-no-library-files-installed-for-google-test), or switch off all tests. This step is done automatically with cmake.
 
-1. Install gtest in the system (not ideal)
-<pre> 
-sudo apt-get install libgtest-dev cmake
-cd /usr/src/gtest
-sudo cmake .
-sudo make
-sudo mv libg* /usr/lib/
-</pre> 
+### Actual Build
 
-2. Clone gtest inside our repo (recommended)
-So far it is not submodule for political reasons. You may do it submodule in your fork.
-<pre> 
-mkdir -P siblings
-cd ./siblings
-git clone https://github.com/google/googletest.git 
-cp -r googletest/googletest gtest
-</pre> 
-
-Alternatively
-<pre> 
-cd ./siblings
-./clone_gtest.sh
-</pre> 
-
-After this - CMake would find it.
-
-* Enter the root directory of the code enter
+  Enter the root directory of the code enter
 <pre>
 mkdir build
 cd build
