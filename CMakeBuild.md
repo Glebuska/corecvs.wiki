@@ -59,7 +59,9 @@ sudo apt-get install libavcodec-dev libavutil-dev libavformat-dev libswscale-dev
   If you get error with qscript module you can add following packages
   <pre> sudo apt-get install qtscript-tools qtscript5-dev </pre>
 
-### You will also need to build Google Test (http://askubuntu.com/questions/145887/why-no-library-files-installed-for-google-test), or switch off all tests. This step is done automatically with cmake.
+### GTest 
+
+You will also need to build Google Test (http://askubuntu.com/questions/145887/why-no-library-files-installed-for-google-test), or switch off all tests. This step is done automatically with cmake.
 
 ### Actual Build
 
