@@ -1,5 +1,15 @@
 # Instruction how to build a project
 
+## CI
+
+  Continuous integration is partially supported for this build using Github Actions. 
+  Please check [Status](https://github.com/PimenovAlexander/corecvs/actions) for the build. If the build is ok, most probably problem is on your side.
+  
+  Build status for [master_cmake](https://github.com/PimenovAlexander/corecvs/tree/master_cmake) branch without OpenCV built with [ccpp.yaml](https://github.com/PimenovAlexander/corecvs/blob/master_cmake/.github/workflows/ccpp.yaml)
+
+![](https://github.com/PimenovAlexander/corecvs/workflows/CMake_Ubuntu/badge.svg?branch=master_cmake)
+
+
 ## Linux 
 
 A word on prerequisites. Core of the project has no dependances and should work with C++14. Only prerequisite would be qmake. However if you only need core, you would have to comment out all the other sub-projects. 
