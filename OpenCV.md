@@ -30,6 +30,12 @@ make -j 12
 sudo make install
 ```
 
+Some usages require opencv_contrib
+
+```
+ -DOPENCV_EXTRA_MODULES_PATH=<opencv_contrib>/modules
+```
+
 Done. Your data is set. You need to refer it during both build and run stages.
 
 ## Building CoreCVS with Opencv
