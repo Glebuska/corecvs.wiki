@@ -65,12 +65,11 @@ You will also need to build Google Test (http://askubuntu.com/questions/145887/w
 
 ### Actual Build
 
-  Enter the root directory of the code enter
+  In the root directory of the code please execute
 <pre>
 mkdir build
 cd build
 cmake ..
-cd ..
 make
 </pre>
 Or on all cores
@@ -78,7 +77,6 @@ Or on all cores
 mkdir build
 cd build
 cmake ..
-cd ..
 make -j
 </pre>
 
