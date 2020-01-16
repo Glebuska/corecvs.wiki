@@ -11,6 +11,8 @@ Info about nonfree support could be found here - https://elbauldelprogramador.co
 Before we begin choose preferred install path. I recommend /opt/opencv-3.4.6.
 You would need ~4.6G of space during build and ~130Mb for binaries.
 
+### Without Contrib (rarely needed)
+
 ```bash
 mkdir -p ~/3rd_party/opencv
 cd ~/3rd_party/opencv
@@ -30,10 +32,25 @@ make -j 12
 sudo make install
 ```
 
+### With Contrib (prefer by OpenCV dependent fan-students)
+
 Some usages require opencv_contrib
 
-```
- -DOPENCV_EXTRA_MODULES_PATH=<opencv_contrib>/modules
+```bash
+mkdir -p ~/3rd_party/opencv
+cd ~/3rd_party/opencv
+wget https://codeload.github.com/opencv/opencv/zip/3.4.6 -O opencv-3.4.6.zip
+unzip opencv-3.4.6.zip 
+wget https://github.com/opencv/opencv_contrib/archive/3.4.6.zip -O opencv_contrib-3.4.6.zip
+unzip opencv_contrib-3.4.6.zip 
+cd opencv-3.4.6/
+mkdir build
+cd build
+# You probably want to switch off some modules to save space
+# OpenCV PNG could probably interfere with Qt PNG support. Depends on the versions
+cmake -DWITH_PNG=false -D CMAKE_BUILD_TYPE=RELEASE -D CMAKE_INSTALL_PREFIX=/opt/opencv-3.4.6 ..  -DOPENCV_EXTRA_MODULES_PATH=../opencv_contrib-3.4.6/modules
+
+sudo make install
 ```
 
 Done. Your data is set. You need to refer it during both build and run stages.
