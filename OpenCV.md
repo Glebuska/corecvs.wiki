@@ -37,7 +37,7 @@ sudo make install
 Some usages require opencv_contrib. Here is an action that checks it:
 Build status for [opencv_build_instructions](https://github.com/PimenovAlexander/corecvs/blob/opencv_build_instructions/.github/workflows/ubuntu_opencv_from_scratch.yml) branch
 
-![](https://github.com/PimenovAlexander/corecvs/workflows/CMake_Ubuntu/badge.svg?branch=opencv_build_instructions)
+![](https://github.com/PimenovAlexander/corecvs/workflows/Ubuntu_Build_OpenCV_FromScratch/badge.svg?branch=opencv_build_instructions)
 
 
 ```bash
