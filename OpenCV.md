@@ -34,7 +34,11 @@ sudo make install
 
 ### With Contrib (prefer by OpenCV dependent fan-students)
 
-Some usages require opencv_contrib
+Some usages require opencv_contrib. Here is an action that checks it:
+Build status for [opencv_build_instructions](https://github.com/PimenovAlexander/corecvs/blob/opencv_build_instructions/.github/workflows/ubuntu_opencv_from_scratch.yml) branch
+
+![](https://github.com/PimenovAlexander/corecvs/workflows/CMake_Ubuntu/badge.svg?branch=opencv_build_instructions)
+
 
 ```bash
 mkdir -p ~/3rd_party/opencv
