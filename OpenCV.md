@@ -48,7 +48,7 @@ mkdir build
 cd build
 # You probably want to switch off some modules to save space
 # OpenCV PNG could probably interfere with Qt PNG support. Depends on the versions
-cmake -DWITH_PNG=false -D CMAKE_BUILD_TYPE=RELEASE -D CMAKE_INSTALL_PREFIX=/opt/opencv-3.4.6   -DOPENCV_EXTRA_MODULES_PATH=../opencv_contrib-3.4.6/modules ..
+cmake -DWITH_PNG=false -D CMAKE_BUILD_TYPE=RELEASE -D CMAKE_INSTALL_PREFIX=/opt/opencv-3.4.6   -DOPENCV_EXTRA_MODULES_PATH=../../opencv_contrib-3.4.6/modules ..
 
 sudo make install
 ```
