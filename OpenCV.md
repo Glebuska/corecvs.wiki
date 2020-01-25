@@ -1,9 +1,9 @@
 # Building OpenCV for compatibly with CoreCVS
 
-* Please don't use openCV if you don't need it.
+* Please don't use OpenCV if you don't need it.
 * Please use OpenCV if you feel you need it.
 
-OpenCV 3.X is supported. OpenCV 2.X support is discontinued.
+OpenCV 3.4.6+ is supported. OpenCV 2.X support is discontinued.
 Info about nonfree support could be found here - https://elbauldelprogramador.com/en/how-to-compile-opencv3-nonfree-part-from-source/#2-download-and-unpack-nonfree-part
 
 ## Instructions
@@ -32,7 +32,7 @@ make -j 12
 sudo make install
 ```
 
-### With Contrib (prefer by OpenCV dependent fan-students)
+### With Contrib (prefered by OpenCV-dependent fan-students)
 
 Some usages require opencv_contrib. Here is an action that checks it:
 Build status for [opencv_build_instructions](https://github.com/PimenovAlexander/corecvs/blob/opencv_build_instructions/.github/workflows/ubuntu_opencv_from_scratch.yml) branch
