@@ -4,6 +4,9 @@
 * Please use OpenCV if you feel you need it.
 
 OpenCV 3.4.6+ is supported. OpenCV 2.X support is discontinued.
+Build is checked for
+* OpenCV 3.4.6
+* OpenCV 3.4.9
 Info about nonfree support could be found here - https://elbauldelprogramador.com/en/how-to-compile-opencv3-nonfree-part-from-source/#2-download-and-unpack-nonfree-part
 
 ## Instructions
@@ -37,7 +40,8 @@ sudo make install
 Some usages require opencv_contrib. Here is an action that checks it:
 Build status for [opencv_build_instructions](https://github.com/PimenovAlexander/corecvs/blob/opencv_build_instructions/.github/workflows/ubuntu_opencv_from_scratch.yml) branch
 
-![](https://github.com/PimenovAlexander/corecvs/workflows/Ubuntu_Build_OpenCV_FromScratch/badge.svg?branch=opencv_build_instructions)
+![](https://github.com/PimenovAlexander/corecvs/workflows/Ubuntu_Build_OpenCV3.4.6_FromScratch/badge.svg?branch=opencv_build_instructions)
+![](https://github.com/PimenovAlexander/corecvs/workflows/Ubuntu_Build_OpenCV3.4.9_FromScratch/badge.svg?branch=opencv_build_instructions)
 
 
 ```bash
