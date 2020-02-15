@@ -64,15 +64,29 @@ Done. Your data is set. You need to refer it during both build and run stages.
 Return to CVS build repository (setup instructions - https://github.com/PimenovAlexander/corecvs/wiki/Build)
 Before build make sure **with_opencv** in switched on in CMake or cvs-config.pri
 
+### QMake Build
+
 ```bash
 export OPENCV_PATH=/opt/opencv-3.4.6
 qmake -r
 make -j 12
 ```
-You should see the following during CMake or qmake phase
+You should see the following during qmake phase
 ```
 Project MESSAGE: Compiling with OpenCV from /opt/opencv-3.4.6
 Project MESSAGE: Using OpenCV 3.x
+```
+
+### CMake build
+```bash
+export OpenCV_DIR=/opt/opencv-3.4.6
+cmake ..
+make -j 12
+```
+You should see the following during cmake phase
+```
+-- Including OpenCV on CORECVS build
+-- Found OpenCV: /opt/opencv-3.4.6 (found version "3.4.6") 
 ```
 
 Well you are done now. Don't forget to do 
