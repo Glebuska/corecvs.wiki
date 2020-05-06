@@ -20,7 +20,7 @@ git clone https://github.com/PimenovAlexander/corecvs.git .</pre>
 <pre>sudo apt-get install qt5-default qt5-qmake gcc g++ 
 sudo apt-get install libqt5serialport5-dev</pre> 
 
-* Optional prerequisites. I recommend installing them, it they are awalibale they would be used autmomatically, in case you force them off in cvs-config.pri
+* Optional prerequisites. I recommend installing them, it they are avalibale they would be used autmomatically, in case you force them off in cvs-config.pri
 
 <pre>sudo apt-get install libjpeg-dev libpng-dev</pre>
 <pre>sudo apt-get install libopenblas-dev liblapacke-dev</pre>
@@ -37,6 +37,7 @@ Ubuntu Cosmic 18.10
 <pre> 
 sudo apt-get install libtbb-dev libopencv-*3.* graphviz valgrind libxtst-dev
 sudo apt-get install libavcodec-dev libavutil-dev libavformat-dev libswscale-dev
+sudo apt-get install libfftw3-dev libsoapysdr-dev
 </pre> 
 
 
