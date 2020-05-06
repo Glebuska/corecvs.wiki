@@ -43,6 +43,7 @@ I recommend installing them, it they are available they would be used automatica
 
 <pre>sudo apt-get install libjpeg-dev libpng-dev</pre>
 <pre>sudo apt-get install libopenblas-dev liblapacke-dev</pre>
+<pre>sudo apt-get install libfftw3-dev libsoapysdr-dev</pre>
 
 ### Optional prerequisites II. 
 
