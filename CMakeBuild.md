@@ -7,11 +7,11 @@
   
   Build status for [master_cmake](https://github.com/PimenovAlexander/corecvs/tree/master_cmake) branch without OpenCV built with [ccpp.yaml](https://github.com/PimenovAlexander/corecvs/blob/master_cmake/.github/workflows/ccpp.yaml)
 
-![](https://github.com/PimenovAlexander/corecvs/workflows/CMake_Ubuntu/badge.svg?branch=master_cmake)
+master_cmake - ![](https://github.com/PimenovAlexander/corecvs/workflows/CMake_Ubuntu/badge.svg?branch=master_cmake)
 
-![](https://github.com/PimenovAlexander/corecvs/workflows/CMake_Ubuntu_No_OpenCV/badge.svg?branch=master_cmake)
+master_cmake - ![](https://github.com/PimenovAlexander/corecvs/workflows/CMake_Ubuntu_No_OpenCV/badge.svg?branch=master_cmake)
 
-![](https://github.com/PimenovAlexander/corecvs/workflows/CMake_Ubuntu/badge.svg?branch=apimenov_http)
+apimenov_http - ![](https://github.com/PimenovAlexander/corecvs/workflows/CMake_Ubuntu/badge.svg?branch=apimenov_http)
 
 
 Build status for [opencv_build_instructions](https://github.com/PimenovAlexander/corecvs/blob/opencv_build_instructions/.github/workflows/ubuntu_opencv_from_scratch.yml) branch
