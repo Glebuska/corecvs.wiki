@@ -11,6 +11,8 @@
 
 ![](https://github.com/PimenovAlexander/corecvs/workflows/CMake_Ubuntu_No_OpenCV/badge.svg?branch=master_cmake)
 
+![](https://github.com/PimenovAlexander/corecvs/workflows/CMake_Ubuntu/badge.svg?branch=apimenov_http)
+
 
 Build status for [opencv_build_instructions](https://github.com/PimenovAlexander/corecvs/blob/opencv_build_instructions/.github/workflows/ubuntu_opencv_from_scratch.yml) branch
 
