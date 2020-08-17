@@ -43,9 +43,9 @@ sudo apt-get install libqt5serialport5-dev</pre>
 
 I recommend installing them, it they are available they would be used automatically.
 
-<pre>sudo apt-get install libjpeg-dev libpng-dev</pre>
+<pre>sudo apt-get install libjpeg-dev libpng-dev libgif-dev</pre>
 <pre>sudo apt-get install libopenblas-dev liblapacke-dev</pre>
-<pre>sudo apt-get install libfftw3-dev libsoapysdr-dev</pre>
+<pre>sudo apt-get install libfftw3-dev libsoapysdr-dev libevent-dev</pre>
 
 ### Optional prerequisites II. 
 
